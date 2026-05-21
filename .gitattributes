@@ -1,0 +1,6 @@
+# Normalise line endings: store text files with LF in the repo.
+* text=auto eol=lf
+
+# Binary assets — never touch.
+*.gif binary
+*.db  binary

@@ -1,0 +1,6 @@
+template_id,source_path,status,approver,approved_at,sme_role,sme_name,sme_signed_at,benchmark_id,validator_passed,freshness_caveat,last_drift_check,notes
+daily_yield_by_line,templates/daily_yield_by_line.sql,validated,gov.reviewer,2026-03-02,,,,BMK-001,yes,"Reporting replica; data current to the prior business day.",2026-05-01,"General self-service reporting template."
+downtime_by_reason,templates/downtime_by_reason.sql,validated,gov.reviewer,2026-03-04,,,,BMK-002,yes,"Reporting replica; data current to the prior business day.",2026-05-01,""
+work_order_status,templates/work_order_status.sql,validated,gov.reviewer,2026-03-11,,,,BMK-003,yes,"Reporting replica; data current to the prior business day.",2026-05-01,"sort_column is an identifier parameter (regex-checked, allow-listed)."
+measurement_lookup,templates/measurement_lookup.sql,validated,gov.reviewer,2026-03-18,,,,BMK-004,yes,"Attribute store; lookups not pinned to work_order_id may scan widely.",2026-05-01,"EAV lookup; expect an eav-key-predicate warning."
+scrap_rate_analysis,templates/scrap_rate_analysis.sql,reviewed,gov.reviewer,2026-04-20,quality_engineer,,,BMK-005,yes,"Reporting replica; data current to the prior business day.",2026-04-20,"Carve-out: production_decision. Awaiting SME sign-off before promotion to validated."

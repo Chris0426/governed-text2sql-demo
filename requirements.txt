@@ -1,0 +1,9 @@
+# Core pipeline (CLI + governance gate)
+sqlglot>=25.0        # SQL parsing for the AST-based validator rules
+
+# MCP server only (not needed for the no-API-key CLI)
+mcp>=1.2             # Model Context Protocol server SDK
+
+# Development
+pytest>=8.0
+pillow>=10.0         # only to regenerate the demo GIF (scripts/render_gif.py)

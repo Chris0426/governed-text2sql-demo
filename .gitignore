@@ -1,0 +1,23 @@
+# Local working docs — never publish (see BRIEF.md)
+BRIEF.md
+ARCHITECTURE_NOTES.md
+LINKEDIN_POST.md
+
+# Generated database (rebuilt from data/schema.sql + data/seed.py)
+factory.db
+
+# Runtime audit output
+audit_logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
