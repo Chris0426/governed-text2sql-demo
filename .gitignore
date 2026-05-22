@@ -9,6 +9,10 @@ factory.db
 # Runtime audit output
 audit_logs/
 
+# Local media assets — demo recordings and other large binaries kept local
+# (a 100 MB+ file would exceed GitHub's file-size limit anyway).
+media/
+
 # Python
 __pycache__/
 *.py[cod]
